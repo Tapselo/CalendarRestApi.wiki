@@ -7,4 +7,4 @@ It contains simple actions as making/editing database with events, users and not
 Database in MongoDB made and managed with mongoose. Tests are using Supertest, Mocha and Chai.
 
 Documentation made on Swagger:
-https://app.swaggerhub.com/apis/Tapselo/CalendarAPP/1.0.0
+https://app.swaggerhub.com/apis-docs/Tapselo/CalendarAPP/1.0.0
